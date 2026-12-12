@@ -1,12 +1,12 @@
 <section class="hero">
-  <span class="eyebrow">Specialty Coffee & Kitchen</span>
-  <h1>Sajian Harian & Manajemen Stok Kafe</h1>
+  <span class="eyebrow">Kopi & Cerita Sore</span>
+  <h1>Kedai Senja, tempat singgah selepas kuliah</h1>
   <p class="lead">
-    Jelajahi kurasi kopi, minuman non-kopi, dan camilan segar kami secara real-time,
-    atau kelola ketersediaan stok langsung melalui panel admin.
+    Pilih kopi, minuman non-kopi, atau camilan hangat dari buku menu kami.
+    Stoknya diperbarui langsung oleh admin kedai.
   </p>
   <div class="hero-actions">
-    <a href="/menu" class="btn-primary">Lihat Katalog Menu</a>
-    <a href="/admin/menu" class="btn-secondary">Panel Admin</a>
+    <a href="/menu" class="btn-primary">Buka Buku Menu</a>
+    <a href="/admin/menu" class="btn-secondary">Ruang Admin</a>
   </div>
-</section>  
+</section> 

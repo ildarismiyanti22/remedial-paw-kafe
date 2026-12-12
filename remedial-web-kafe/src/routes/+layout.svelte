@@ -8,14 +8,11 @@
 
 <header class="navbar">
   <div class="nav-inner">
-    <a href="/" class="brand">
-      <span class="dot"></span>
-      Kafe Kampus
-    </a>
+    <a href="/" class="brand"><span class="dot"></span> Kedai Senja</a>
     <nav class="nav-links">
       <a href="/">Beranda</a>
-      <a href="/menu">Katalog Menu</a>
-      <a href="/admin/menu">Admin</a>
+      <a href="/menu">Buku Menu</a>
+      <a href="/admin/menu">Ruang Admin</a>
       {#if !sesi.token}
         <a href="/login" class="nav-cta">Masuk</a>
       {/if}
